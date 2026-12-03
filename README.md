@@ -48,16 +48,23 @@ Just an anonymous mind exploring the endless intersection of technology, imagina
 
 ### 05 / Philosophy
 
-> The universe is too vast to spend a lifetime understanding just one corner of it.
->
-> Observe everything. Question everything. Remain curious.
+<p align="center">
+  <i>"Throughout Heaven and Earth, I alone am the honored one."</i>
+</p>
+<p align="center">— Satoru Gojo</p>
 
----
+THE NATURE OF JUSTICE
 
 <p align="center">
-  <i>"Just passing through this infinite collection of possibilities."</i>
+  <i>"Pirates are evil? The Marines are righteous? These terms have always changed throughout the course of history!"</i>
+</p>
+
+<p align="center">— Donquixote Doflamingo</p>
+
+Peace and war create different perspectives. Those at the top shape what the world calls right and wrong. Ultimately, victory shapes the history people remember.
 </p>
 
 <p align="center">
   ⋆｡°✩ ─────────────── ✩°｡⋆
 </p>
+
