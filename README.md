@@ -56,7 +56,7 @@ Just an anonymous mind exploring the endless intersection of technology, imagina
 THE NATURE OF JUSTICE
 
 <p align="center">
-  <i>"Pirates are evil? The Marines are righteous? These terms have always changed throughout the course of history!"</i>
+  <i>"Pirates are evil? The Marines are righteous? These terms have always changed throughout the course of history! Kids who have never seen peace and kids who have never seen war have different values! Those who stand at the top determine what's wrong and what's right! This very place is neutral ground! Justice will prevail, you say? But of course it will! Whoever wins this war becomes justice!""</i>
 </p>
 
 <p align="center">— Donquixote Doflamingo</p>
